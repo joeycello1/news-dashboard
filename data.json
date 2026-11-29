@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-11-29T17:48:30.000Z",
+    "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+    "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+    "source": "The Guardian",
+    "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chipsUS lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained...",
+    "keyword": "CNN",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-11-29T17:15:00.000Z",
     "title": "Why your desktop PC keeps waking up by itself (and how to make it stop)",
     "link": "https://www.engadget.com/2326115/desktop-pc-keeps-waking-up-how-to-stop/",
@@ -178,23 +187,5 @@
     "summary": "Revenue from sports betting has now reached $17 billion. The enormous rise of legalized betting has some worried about where it's all heading, especially after a series of high-profile cases involving athletes betting on their own performance. Nick B...",
     "keyword": "PBS",
     "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/11/sportsbetting.mp3"
-  },
-  {
-    "timestamp": "2026-11-27T18:07:43.000Z",
-    "title": "The Guardian view on AI and the Riemann hypothesis: a triumph of intelligence, a test of democracy | Editorial",
-    "link": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-ai-and-the-riemann-hypothesis-a-triumph-of-intelligence-a-test-of-democracy",
-    "source": "The Guardian",
-    "summary": "Machines are solving problems that have been beyond the reach of human ingenuity. Their growing power must not become the sole preserve of billionairesFor the average person, the news that AI has helped crack a problem that has defied mathematicians...",
-    "keyword": "the-daily",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-11-27T18:06:01.000Z",
-    "title": "The Guardian view on the Children's Booker prize: everyone is a winner | Editorial",
-    "link": "https://www.theguardian.com/commentisfree/2026/nov/27/the-guardian-view-on-the-childrens-booker-prize-everyone-is-a-winner",
-    "source": "The Guardian",
-    "summary": "In a landscape dominated by the same names and celebrity authors, this new award shines a spotlight on great titles that might have been overlooked\"Why shouldn't a great children's book have the same status as a great adult book?\" asked Frank Cottrel...",
-    "keyword": "Time Travel",
-    "audioLink": ""
   }
 ]
