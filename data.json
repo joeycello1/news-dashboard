@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-02T19:21:36.000Z",
+    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+    "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "source": "Ars Technica",
+    "summary": "Google's voice models are finally getting the Gemini 4 treatment....",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-02T18:49:26.000Z",
+    "title": "At Trump Tower, they're making Christmas tacky again",
+    "link": "https://www.theguardian.com/us-news/2026/dec/02/at-trump-tower-theyre-making-christmas-cheap-again",
+    "source": "The Guardian",
+    "summary": "In the White House, you'll find relatively tasteful Christmas decorations. At Trump Tower, you can purchase a rubber hybrid of a chicken and the presidentThis was originally published in This Week in Trumpland. Sign up to receive it in your inbox eve...",
+    "keyword": "PBS",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-02T16:51:00.000Z",
     "title": "DOJ Sends Nvidia Subpoenas",
     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1034739256.mp3",
@@ -259,14 +277,5 @@
     "summary": "Iran's top security official has a stark warning for the US if fighting resumes. Anthropic is delaying its next big release. Southern California is bracing for a powerful storm, days after a 5.0 magnitude earthquake. The man behind the deadly 2009 ma...",
     "keyword": "podcastchoices.com",
     "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8964573134.mp3"
-  },
-  {
-    "timestamp": "2026-11-30T19:31:06.000Z",
-    "title": "Wine gets native Apple Silicon support for all of your Windows emulation needs",
-    "link": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
-    "source": "Engadget",
-    "summary": "This should improve performance, as it will no longer require Rosetta 2....",
-    "keyword": "Windows",
-    "audioLink": ""
   }
 ]
