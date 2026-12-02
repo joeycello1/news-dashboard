@@ -1,5 +1,32 @@
 [
   {
+    "timestamp": "2026-12-02T23:50:54.000Z",
+    "title": "Southern California assess damage from powerful storm and floods",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/californiastorms.mp3",
+    "source": "PBS Newshour",
+    "summary": "Authorities in Southern California are assessing the damage from a powerful storm that left widespread destruction in its wake. Heavy rains triggered dangerous flooding and mudslides, prompting dramatic rescues. At least 200 people have been rescued,...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/californiastorms.mp3"
+  },
+  {
+    "timestamp": "2026-12-02T23:45:17.000Z",
+    "title": "News Wrap: Congress approves bill to force release of more Epstein records",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapduffyhearing.mp3",
+    "source": "PBS Newshour",
+    "summary": "In our news wrap Wednesday, the House and Senate have passed a bill to force the release of more Epstein records by giving states and victims the ability to sue the federal government, Transportation Secretary Sean Duffy made his plea for an addition...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapduffyhearing.mp3"
+  },
+  {
+    "timestamp": "2026-12-02T23:35:28.000Z",
+    "title": "Rep. Chip Roy pushes for stock trading ban across all 3 branches",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/stockbanmarket.mp3",
+    "source": "PBS Newshour",
+    "summary": "A Republican bill to ban stock trading by lawmakers hit a roadblock on Tuesday. The measure would ban trading in new stocks, but allow members to keep stocks they own when entering Congress. Those who opposed it say they want a tougher bill and want...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/stockbanmarket.mp3"
+  },
+  {
     "timestamp": "2026-12-02T21:59:00.000Z",
     "title": "SCOTUS Second Amendment Showdown",
     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1988245535.mp3",
@@ -250,50 +277,5 @@
     "summary": "Spain has become the latest European country to swing to the right, as voters ousted one of the continent's most prominent left-wing leaders. The defeat of Prime Minister Pedro S?nchez has set the stage for far-right nationalists to enter the country...",
     "keyword": "PBS",
     "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/11/spain.mp3"
-  },
-  {
-    "timestamp": "2026-11-30T23:50:41.000Z",
-    "title": "News Wrap: College Board investigating 'sophisticated AI' cyberattack",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/11/newswrap-9.mp3",
-    "source": "PBS Newshour",
-    "summary": "In our news wrap Monday, the College Board says it's investigating a \"sophisticated AI\" cyberattack that exposed some user data, the Supreme Court heard arguments on whether school employees can sue their employers directly under Title IX and former...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/11/newswrap-9.mp3"
-  },
-  {
-    "timestamp": "2026-11-30T23:45:45.000Z",
-    "title": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/11/highstakes-1.mp3",
-    "source": "PBS Newshour",
-    "summary": "It will be a week of national and international high stakes in Congress as Nvidia CEO Jensen Huang is scheduled to appear before multiple committees just weeks after news that he had an affair with a woman who allegedly spied for China. Lawmakers als...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/11/highstakes-1.mp3"
-  },
-  {
-    "timestamp": "2026-11-30T23:40:42.000Z",
-    "title": "Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/11/party.mp3",
-    "source": "PBS Newshour",
-    "summary": "On Tuesday, Senate Democrats are set to choose their leaders. Ahead of the vote, Geoff Bennett spoke with Sen. Chris Van Hollen about his leadership bid and the expected congressional testimony of Nvidia CEO Jensen Huang. PBS News is supported by -...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/11/party.mp3"
-  },
-  {
-    "timestamp": "2026-11-30T23:01:00.000Z",
-    "title": "Former Richmond Hill sergeant pleads guilty in sexual misconduct case, gets probation - WTOC",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNzJrMDBRUk85U2psSVJWS016R2NlWXZ2V1U1NnJnUVczcWhrNnVWX25WM2JuOUtmY0kyWGNaTlVqZ0w5a1FYR1dQTkpXYnh6N3BPQkl6UXhvdDktZkpsTTJHVmRRRFp0bUFtV0lHNkxKWG0zS0llc1VGbm5xTVVQUW40dk9vbV9GUFYwNVZsVUJTUV8zc21aRkNYaF9wWkFoX3J6aXV1cHgtNDVKRVFaU0NsWWXSAcgBQVVfeXFMT0hyeVY4b1lHaHR6UlRZT2N3WW5Nd2ZwZHkyQnQ3U29nYUFMOWdHOVpLTTVFWGVtR2FoYjg0M0hPM0xOTEpVRkRScXl3eHcwZmZFdGN0NzFNLVJqUjgwSFBidmNEZU1BdFp6N0dGcTBDS1E4eVdtcmk2NEtkbXlQYllFekhrZUk3ZklocHZwdE42R1BCa0VUbVplVUNla0V0UVBSamZSMFlaNkdFS3h2X004S2lBend2allxLTR2RTYxYjlxbDFFTVQ?oc=5",
-    "source": "Local News via Google",
-    "summary": "Former Richmond Hill sergeant pleads guilty in sexual misconduct case, gets probation&nbsp;&nbsp;WTOC...",
-    "keyword": "Richmond Hill",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-11-30T23:00:00.000Z",
-    "title": "Compare replies from ChatGPT, Gemini, and more with this $54.97 ChatPlayground Cyber Monday offer",
-    "link": "https://mashable.com/tech/nov-30-chatplayground-ai-unlimited-plan-lifetime-subscriptions",
-    "source": "Mashable",
-    "summary": "Get lifetime access to ChatPlayground AI's Unlimited Plan for $54.97 (reg. $619) this Cyber Monday....",
-    "keyword": "Gemini",
-    "audioLink": ""
   }
 ]
