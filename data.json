@@ -18,6 +18,15 @@
     "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7130606724.mp3"
   },
   {
+    "timestamp": "2026-12-04T11:42:37.000Z",
+    "title": "Sen. Chris Van Hollen on Jensen Huang's Senate testimony and the lingering questions",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+    "source": "NPR",
+    "summary": "NPR's A Martinez asks Democratic Senator Chris Van Hollen of Maryland what questions remain after Nvidia CEO Jensen Huang appeared before lawmakers....",
+    "keyword": "NPR",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-04T10:46:34.000Z",
     "title": "Senators Grill Jensen Huang, AI Threat to Encryption, Strait Of Hormuz Fighting",
     "link": "https://www.npr.org/2026/12/04/nx-s1-6064745/senators-grill-jensen-huang-ai-threat-to-encryption-strait-of-hormuz-fighting",
@@ -259,14 +268,5 @@
     "summary": "Another NVIDIA official testifies on Capitol Hill as the Department of Justice looks for answers. The Supreme Court hears oral arguments in a major gun rights case. Transportation Secretary Sean Duffy is getting grilled about the recent air travel me...",
     "keyword": "podcastchoices.com",
     "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY1034739256.mp3"
-  },
-  {
-    "timestamp": "2026-12-02T15:00:00.000Z",
-    "title": "Do You Want More AI in Windows? Microsoft Is Asking for Permission This Time",
-    "link": "https://www.pcmag.com/news/do-you-want-more-ai-in-windows-microsoft-is-asking-for-permission-this",
-    "source": "PCMag",
-    "summary": "After years of Copilot backlash, Windows chief Pavan Davuluri says AI features need to prove they're useful before they ship....",
-    "keyword": "Windows",
-    "audioLink": ""
   }
 ]
