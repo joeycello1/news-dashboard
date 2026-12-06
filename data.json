@@ -54,6 +54,15 @@
     "audioLink": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/b09c1901-2967-4e61-8a7b-faa93ff3d043/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=b09c1901-2967-4e61-8a7b-faa93ff3d043&feed=HMwRVgVt&t=podcast&e=nx-s1-6062430&p=510318&d=1296&size=20746327"
   },
   {
+    "timestamp": "2026-12-05T22:11:00.000Z",
+    "title": "John Bolton Sentenced to Prison",
+    "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4947609606.mp3",
+    "source": "CNN 5 Things",
+    "summary": "Former national security adviser John Bolton is sentenced to six months in prison for mishandling classified material. A major turn in the Kennedy Center legal battle clears the way for a two-year shutdown. The Supreme Court declined to stop the Fort...",
+    "keyword": "podcastchoices.com",
+    "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4947609606.mp3"
+  },
+  {
     "timestamp": "2026-12-05T18:45:00.000Z",
     "title": "6 products and services Microsoft discontinued in 2026",
     "link": "https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026/",
@@ -115,32 +124,5 @@
     "summary": "The U.S. economy unexpectedly lost 6,000 jobs in November, falling well short of expectations. Economists had predicted a gain of 90,000 jobs. The unemployment rate did tick down to 4% due in part to more Americans dropping out of the labor force. Wi...",
     "keyword": "PBS",
     "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/jobs.mp3"
-  },
-  {
-    "timestamp": "2026-12-04T23:50:29.000Z",
-    "title": "News Wrap: John Bolton sentenced to 6 months for mishandling classified information",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-1.mp3",
-    "source": "PBS Newshour",
-    "summary": "In our news wrap Friday, former national security adviser John Bolton was sentenced to six months in federal prison for sending classified information to his relatives, the Supreme Court will not halt the firing squad execution of Fort Hood shooter N...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-1.mp3"
-  },
-  {
-    "timestamp": "2026-12-04T23:45:03.000Z",
-    "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/trumpagenda.mp3",
-    "source": "PBS Newshour",
-    "summary": "President Trump traveled to Arizona to attend the groundbreaking of a computer chip manufacturing facility outside of Phoenix. The visit comes after a week of scrutiny of Nvidia CEO Jensen Huang, who admitted to an affair with a suspected Chinese spy...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/trumpagenda.mp3"
-  },
-  {
-    "timestamp": "2026-12-04T23:40:55.000Z",
-    "title": "Gaza's suffering deepens as heavy rains flood tent camps",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/gaza.mp3",
-    "source": "PBS Newshour",
-    "summary": "Punishing rains are flooding Gaza as conditions in the destroyed strip remain atrocious. More than three years into the war, and one year after a U.S.-brokered ceasefire which Israel routinely violates, hundreds of thousands of Palestinians have been...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/gaza.mp3"
   }
 ]
