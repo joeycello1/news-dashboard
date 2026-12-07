@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-07T18:15:00.000Z",
+    "title": "Why your gaming monitor's refresh rate matters, and how fast does it need to be?",
+    "link": "https://www.engadget.com/2335210/gaming-monitor-refresh-rate-importance-speed/",
+    "source": "Engadget",
+    "summary": "Wondering if a 144Hz or 240Hz gaming monitor is worth it? See how refresh rates, GPU limits and Windows 11 settings affect your games....",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-07T17:33:27.000Z",
     "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
     "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
@@ -160,23 +169,5 @@
     "summary": "Former national security adviser John Bolton is sentenced to six months in prison for mishandling classified material. A major turn in the Kennedy Center legal battle clears the way for a two-year shutdown. The Supreme Court declined to stop the Fort...",
     "keyword": "podcastchoices.com",
     "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4947609606.mp3"
-  },
-  {
-    "timestamp": "2026-12-05T18:45:00.000Z",
-    "title": "6 products and services Microsoft discontinued in 2026",
-    "link": "https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026/",
-    "source": "Engadget",
-    "summary": "Publisher, Windows 11 SE and the 2TB Xbox Series X all reached the end of the line this year....",
-    "keyword": "Windows",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-05T18:30:00.000Z",
-    "title": "How to set up X-Mouse Button Control on your Windows PC",
-    "link": "https://www.engadget.com/2331680/how-to-set-up-x-mouse-button-controls-windows-pc/",
-    "source": "Engadget",
-    "summary": "Your mouse can do far more than point and click. Learn how a free Windows utility lets you customize your buttons and make everyday tasks faster....",
-    "keyword": "Windows",
-    "audioLink": ""
   }
 ]
