@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-07T00:00:00.000Z",
+    "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+    "link": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+    "source": "Engadget",
+    "summary": "NVIDIA&#39;s DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown....",
+    "keyword": "open-source",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-06T19:20:00.000Z",
     "title": "Rare Marilyn Monroe Photographs Reveal the Care Behind This Short Film About Time Travel",
     "link": "https://www.indiewire.com/features/interviews/new-marilyn-monroe-photos-dark-paradise-short-film-1235233517/",
@@ -115,14 +124,5 @@
     "summary": "The US needs more bilingual healthcare workers-this clinic in Albuquerque, New Mexico is training the next generation. An Oklahoma nonprofit has found an innovative way to provide essential supplies and human connection to people experiencing homeles...",
     "keyword": "podcastchoices.com",
     "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2580257832.mp3"
-  },
-  {
-    "timestamp": "2026-12-04T23:55:38.000Z",
-    "title": "Economy 'closer to 1920s' than we should be comfortable with, economist warns",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/jobs.mp3",
-    "source": "PBS Newshour",
-    "summary": "The U.S. economy unexpectedly lost 6,000 jobs in November, falling well short of expectations. Economists had predicted a gain of 90,000 jobs. The unemployment rate did tick down to 4% due in part to more Americans dropping out of the labor force. Wi...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/jobs.mp3"
   }
 ]
