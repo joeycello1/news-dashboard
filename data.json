@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-09T22:18:23.000Z",
+    "title": "Microsoft finally addresses years of complaints about Windows Search",
+    "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+    "source": "Ars Technica",
+    "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane....",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-09T20:00:00.000Z",
     "title": "This Refurbished HP Mini PC Packs a Core i7 and 16GB RAM for Only $325",
     "link": "https://www.pcmag.com/deals/this-refurbished-hp-mini-pc-packs-a-core-i7-and-16gb-ram-for-only-325",
@@ -376,14 +385,5 @@
     "summary": "Why does Windows 11 still force a reboot after major updates? Learn how Patch Tuesday, locked files and kernel changes work....",
     "keyword": "Windows",
     "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-07T22:24:00.000Z",
-    "title": "Musk's Mega-Merger Talks Fall Through",
-    "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4615456001.mp3",
-    "source": "CNN 5 Things",
-    "summary": "The Supreme Court weighs parental rights in a fight over a law protecting transgender runaways. Tesla and SpaceX pull the plug on what would've been the largest corporate merger in history. Conflicting accounts are emerging over an ICE shooting at a...",
-    "keyword": "podcastchoices.com",
-    "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4615456001.mp3"
   }
 ]
