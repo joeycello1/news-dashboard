@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-08T23:55:39.000Z",
+    "title": "House and Senate Republicans at odds over how to avoid government shutdown",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/leadtapedec8.mp3",
+    "source": "PBS Newshour",
+    "summary": "Congress is racing to avoid a government shutdown with just days left before federal funding runs out. House Republicans unveiled a short-term spending bill that would keep most of the government funded through mid-March. But lawmakers in the Senate...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/leadtapedec8.mp3"
+  },
+  {
     "timestamp": "2026-12-08T23:50:28.000Z",
     "title": "DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China",
     "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/chipcharges.mp3",
@@ -367,14 +376,5 @@
     "summary": "Israeli opposition leader Gadi Eisenkot has assembled a minority coalition that could end Prime Minister Benjamin Netanyahu's time in power and reshape Israel's relationship with its neighbors.Senate Democratic leader Chuck Schumer announced he will...",
     "keyword": "NPR",
     "audioLink": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/a6eb9d5c-03ad-4c89-a7c1-7dc4043a2cac/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=a6eb9d5c-03ad-4c89-a7c1-7dc4043a2cac&feed=HMwRVgVt&t=podcast&e=nx-s1-6067813&p=510318&d=804&size=12865663"
-  },
-  {
-    "timestamp": "2026-12-07T00:00:00.000Z",
-    "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
-    "link": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
-    "source": "Engadget",
-    "summary": "NVIDIA&#39;s DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown....",
-    "keyword": "open-source",
-    "audioLink": ""
   }
 ]
