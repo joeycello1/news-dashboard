@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-10T17:25:57.000Z",
+    "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+    "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+    "source": "Ars Technica",
+    "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook....",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-10T17:01:00.000Z",
+    "title": "Harris Teeter plans first Savannah-area store in Richmond Hill - WTOC",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3FaMzduam5mb09acDlINVFib25HcEhjdFU0UVIxX0htUlJjTUVKdTNtSFhqN0FWQjhmakhDdzBORGU2VHFIbDI4bnlwVGFleVZfY3ZnSUZUM1pHT3hndFZqUHE4aVFVbTlKVmlubVV4Z0M2Yl92VFF4VWZ0RC0yZ2k3RldpamMzem1DTEFwbC1CeVVWZGEw?oc=5",
+    "source": "Local News via Google",
+    "summary": "Harris Teeter plans first Savannah-area store in Richmond Hill&nbsp;&nbsp;WTOC...",
+    "keyword": "Richmond Hill",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-10T16:41:00.000Z",
     "title": "Huang Back on the Hill",
     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY6277498624.mp3",
@@ -348,15 +366,6 @@
     "source": "PCMag",
     "summary": "Edit text, convert files, OCR scans, and redact sensitive info on your Windows PC with one payment instead of a monthly plan. This lifetime license is 80% off for a limited time!...",
     "keyword": "Windows",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-08T17:14:00.000Z",
-    "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-    "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-    "source": "Ars Technica",
-    "summary": "The new model rolls out across Google's Gemini ecosystem today....",
-    "keyword": "Gemini",
     "audioLink": ""
   }
 ]
