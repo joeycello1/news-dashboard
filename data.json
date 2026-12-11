@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-11T16:52:00.000Z",
+    "title": "RIP Punch the Monkey",
+    "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7270234899.mp3",
+    "source": "CNN 5 Things",
+    "summary": "What's going on with the stock market lately? (spoiler: AI). A so-called \"ethical hacker\" has posted passport details of a slew of royals and celebrities online. A federal ban on certain hemp products kick in - and small business owners are facing an...",
+    "keyword": "podcastchoices.com",
+    "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY7270234899.mp3"
+  },
+  {
     "timestamp": "2026-12-11T12:52:09.000Z",
     "title": "Apple HomeView Adds Support for ChatGPT, Gemini, Claude with 27.3 Update",
     "link": "https://www.pcmag.com/news/apple-homeview-adds-support-for-chatgpt-gemini-claude-with-273-update",
@@ -366,42 +375,6 @@
     "source": "PCMag",
     "summary": "The Beats Fit Pro lets you bring a bass-forward vibe to your workouts, and now you can get them for $85 less thanks to this Amazon Deal of the Day....",
     "keyword": "vibe",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-09T16:51:56.000Z",
-    "title": "AI Uncovers Severe Windows Server Flaw, and Hackers Are Already Exploiting It",
-    "link": "https://www.pcmag.com/news/ai-uncovers-severe-windows-server-flaw-and-hackers-are-already-exploiting",
-    "source": "PCMag",
-    "summary": "The flaw, CVE-2026-142748, also known as NemesIIS, received a severity score of 9.8 from Microsoft. Security firms are now detecting active exploitation....",
-    "keyword": "Windows",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-09T16:45:00.000Z",
-    "title": "Trump Turns Up His Fed Pressure Campaign",
-    "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5452073106.mp3",
-    "source": "CNN 5 Things",
-    "summary": "A key aide of President Donald Trump hits up the email inboxes of the Federal Reserve's Board of Governors urging them to lower rates ahead of the body's monthly meeting. The Supreme Court hears oral arguments in an immigration case that could have r...",
-    "keyword": "podcastchoices.com",
-    "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5452073106.mp3"
-  },
-  {
-    "timestamp": "2026-12-09T16:25:58.000Z",
-    "title": "The first Sonic the Hedgehog 4 trailer is filled with time travel shenanigans",
-    "link": "https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans/",
-    "source": "Engadget",
-    "summary": "Interestingly, there are barely any humans in the footage....",
-    "keyword": "Time Travel",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-09T16:00:00.000Z",
-    "title": "Microsoft Eyes More Windows 11 Gaming Upgrades for Existing PCs",
-    "link": "https://www.pcmag.com/news/microsoft-eyes-more-windows-11-gaming-upgrades-for-existing-pcs",
-    "source": "PCMag",
-    "summary": "In light of rising memory prices, a Microsoft executive discusses how the company is improving Windows 11 gaming on PCs consumers already own....",
-    "keyword": "Windows",
     "audioLink": ""
   }
 ]
