@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-12T22:35:43.000Z",
+    "title": "How poetry can help you when you have a beauty emergency",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+    "source": "NPR",
+    "summary": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry....",
+    "keyword": "NPR",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-12T22:33:45.000Z",
+    "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+    "source": "NPR",
+    "summary": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid....",
+    "keyword": "NPR",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-12T21:00:00.000Z",
     "title": "HP OmniBook 5 14 (Intel) Review: Premium Perks at a Bargain Price",
     "link": "https://www.pcmag.com/reviews/hp-omnibook-5-14-intel",
@@ -232,32 +250,5 @@
     "summary": "After three decades of Benjamin Netanyahu dominating the country's political landscape, Israel has a new prime minister. Former military chief Gadi Eisenkot takes office following weeks of painstaking coalition negotiations after an October election...",
     "keyword": "PBS",
     "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/israel.mp3"
-  },
-  {
-    "timestamp": "2026-12-10T23:50:03.000Z",
-    "title": "What Israel's leadership change means for the Middle East and U.S. relations",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/israel2.mp3",
-    "source": "PBS Newshour",
-    "summary": "For two views on what a change in leadership means for Israel, the Middle East and relations with the U.S., Geoff Bennett spoke with Yohanan Plesner and Mouin Rabbani. Plesner is the president of the Israel Democracy Institute and a former member of...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/israel2.mp3"
-  },
-  {
-    "timestamp": "2026-12-10T23:45:48.000Z",
-    "title": "Congress races to avert government shutdown as Friday deadline looms",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/highstakes.mp3",
-    "source": "PBS Newshour",
-    "summary": "Just hours remain for lawmakers to pass a funding bill to avert a government shutdown. Lisa Desjardins reports on where negotiations stand and the other major legislation still making its way through Congress. PBS News is supported by - https://www.p...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/highstakes.mp3"
-  },
-  {
-    "timestamp": "2026-12-10T23:40:44.000Z",
-    "title": "News Wrap: Labor Department says inflation remains high",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-3.mp3",
-    "source": "PBS Newshour",
-    "summary": "In our news wrap Thursday, the Labor Department said prices rose 3.7% in November when compared to last year, President Trump called for tougher sentences for juvenile defendants convicted of heinous crimes, a series of cyberattacks is affecting unem...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-3.mp3"
   }
 ]
