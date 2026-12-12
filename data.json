@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-12T21:00:00.000Z",
+    "title": "HP OmniBook 5 14 (Intel) Review: Premium Perks at a Bargain Price",
+    "link": "https://www.pcmag.com/reviews/hp-omnibook-5-14-intel",
+    "source": "PCMag",
+    "summary": "Starting at just under $500, the HP OmniBook 5 14 offers a premium build, an OLED display, and marathon battery life, making it one of the best budget Windows ultraportables you can buy....",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-12T20:15:00.000Z",
     "title": "Windows has a hidden \"God Mode\" you can access from your desktop",
     "link": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
@@ -258,33 +267,6 @@
     "source": "PCMag",
     "summary": "1min.AI gives you lifetime access to major AI models like ChatGPT and Claude with no monthly fees to worry about. And right now, lifetime access is 87% off!...",
     "keyword": "Gemini",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-10T21:52:00.000Z",
-    "title": "Netanyahu Ousted",
-    "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3253003780.mp3",
-    "source": "CNN 5 Things",
-    "summary": "Former Israeli military chief Gadi Eisenkot has been sworn in as Israel's next prime minister. What the latest inflation report means for your wallet. The Senate is expected to vote to avert government shutdown. The Trump administration made a major...",
-    "keyword": "podcastchoices.com",
-    "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY3253003780.mp3"
-  },
-  {
-    "timestamp": "2026-12-10T21:02:53.000Z",
-    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-    "source": "Ars Technica",
-    "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it....",
-    "keyword": "Windows",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-10T21:00:00.000Z",
-    "title": "Android's Quick Share can automatically back up photos to Windows PCs",
-    "link": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/",
-    "source": "Engadget",
-    "summary": "Tired of cloud storage limits or hunting for a USB cable? Quick Share can automatically back up Android photos to your Windows PC, but what about Samsung?...",
-    "keyword": "Windows",
     "audioLink": ""
   }
 ]
