@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-14T21:38:06.000Z",
+    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+    "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+    "source": "Ars Technica",
+    "summary": "The NemesIIS fallout is still very much in play....",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-14T18:52:47.000Z",
     "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
     "link": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
@@ -186,15 +195,6 @@
     "source": "NPR",
     "summary": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid....",
     "keyword": "NPR",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-12T21:00:00.000Z",
-    "title": "HP OmniBook 5 14 (Intel) Review: Premium Perks at a Bargain Price",
-    "link": "https://www.pcmag.com/reviews/hp-omnibook-5-14-intel",
-    "source": "PCMag",
-    "summary": "Starting at just under $500, the HP OmniBook 5 14 offers a premium build, an OLED display, and marathon battery life, making it one of the best budget Windows ultraportables you can buy....",
-    "keyword": "Windows",
     "audioLink": ""
   }
 ]
