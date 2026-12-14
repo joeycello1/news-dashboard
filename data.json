@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-14T00:45:00.000Z",
+    "title": "One leftover folder could be hogging gigabytes after a Windows 11 update",
+    "link": "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/",
+    "source": "Engadget",
+    "summary": "Windows.old is likely the culprit....",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-13T18:00:00.000Z",
     "title": "How to enable Secure Boot in Windows 11",
     "link": "https://www.engadget.com/2338812/how-to-enable-secure-boot-in-windows-11/",
@@ -169,23 +178,5 @@
     "summary": "Dec. 12 - Harris Teeter Expands into Richmond Hill, Part of Southeast U.S. Expansion&nbsp;&nbsp;Savannah Business Journal...",
     "keyword": "Richmond Hill",
     "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-11T23:57:25.000Z",
-    "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/leadtapedec112026.mp3",
-    "source": "PBS Newshour",
-    "summary": "Authorities in Milwaukee are investigating a deadly shooting at a mosque. Police say one person is dead and a second was injured after an armed man tried to enter the building in a targeted attack. The gunman was shot by a bystander. The suspect had...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/leadtapedec112026.mp3"
-  },
-  {
-    "timestamp": "2026-12-11T23:55:14.000Z",
-    "title": "News Wrap: Senate moves forward on bill to avoid government shutdown",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswraapdec11mp3.mp3",
-    "source": "PBS Newshour",
-    "summary": "In our news wrap Friday, the Senate moved forward on a spending bill to avoid a government shutdown, a federal appeals court upheld an order that found the Pentagon cannot punish Arizona Sen. Mark Kelly for taking part in a video urging troops to ref...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswraapdec11mp3.mp3"
   }
 ]
