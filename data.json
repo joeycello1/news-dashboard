@@ -1,5 +1,32 @@
 [
   {
+    "timestamp": "2026-12-15T14:31:26.000Z",
+    "title": "Google's Free Gemini Agent Handles All Your Tasks in One Continuous Chat",
+    "link": "https://www.pcmag.com/news/googles-free-gemini-agent-handles-all-your-tasks-in-one-continuous-chat",
+    "source": "PCMag",
+    "summary": "The new Gemini Agent can proactively provide updates and list scheduled activities while executing multiple agentic tasks at once....",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-15T14:06:34.000Z",
+    "title": "NemesIIS Windows Server Flaw Used to Breach Antivirus Provider Trend Micro",
+    "link": "https://www.pcmag.com/news/nemesiis-windows-server-flaw-used-to-breach-antivirus-provider-trend-micro",
+    "source": "PCMag",
+    "summary": "Hackers stole customer information, including full name, company name, email address, username, and a partner portal login password....",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-15T14:00:00.000Z",
+    "title": "SwifDoo PDF Pro for Windows Is Only $24 With a Special Code Through Dec. 20",
+    "link": "https://www.pcmag.com/deals/swifdoo-pdf-pro-for-windows-is-only-24-with-a-special-code-through-dec",
+    "source": "PCMag",
+    "summary": "It's an Acrobat alternative that lets you fix text, combine files, and sign documents in one Windows app. And for a few more days, it's yours forever for 81% off....",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-15T12:17:00.000Z",
     "title": "Lawyers For Death Row Inmate Christa Pike Back In Court Today",
     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY4876202339.mp3",
@@ -221,15 +248,6 @@
     "link": "https://www.pcmag.com/reviews/asus-rog-usb-be92",
     "source": "PCMag",
     "summary": "The Asus ROG USB-BE92 is a tri-band Wi-Fi 7 USB adapter that lets you upgrade your Windows desktop or laptop to Wi-Fi 7. It's easy to install and works in a pinch, but its bulkiness limits its appeal....",
-    "keyword": "Windows",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-13T15:00:00.000Z",
-    "title": "Score Office Professional 2021 and Windows 11 Pro for Just $36",
-    "link": "https://www.pcmag.com/deals/score-office-professional-2021-and-windows-11-pro-for-just-36",
-    "source": "PCMag",
-    "summary": "The bundle makes sense when your PC setup calls for both an operating system and a suite for everyday work. It's ideal for all your documents, spreadsheets, and presentations, and it's 91% off....",
     "keyword": "Windows",
     "audioLink": ""
   }
