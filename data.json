@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-15T23:55:24.000Z",
+    "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/lizdebrief.mp3",
+    "source": "PBS Newshour",
+    "summary": "G20 world leaders wrapped up their final day in Florida, releasing a joint declaration on areas of agreement, but no mention of serious issues, like AI regulation or Russia's war in Ukraine, which loomed large once again. Though the summit has ended,...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/lizdebrief.mp3"
+  },
+  {
+    "timestamp": "2026-12-15T23:50:45.000Z",
+    "title": "What Trump's treatment of Russia at G20 signals to the world",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/g20russia.mp3",
+    "source": "PBS Newshour",
+    "summary": "At President Trump's insistence, Russia was given a prominent role at the G20 summit, while Ukraine's President Zelenskyy was not invited and faced renewed criticism from Trump. What does that suggest about where the U.S. stands on Russia's war in Uk...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/g20russia.mp3"
+  },
+  {
     "timestamp": "2026-12-15T23:45:02.000Z",
     "title": "News Wrap: Immigration officer charged in death of Alex Pretti",
     "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapdec15.mp3",
@@ -330,15 +348,6 @@
     "source": "Local News via Google",
     "summary": "Richmond Hill Parker's Kitchen to be demolished, reopen in 2027&nbsp;&nbsp;Savannah Morning News...",
     "keyword": "Richmond Hill",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-14T00:45:00.000Z",
-    "title": "One leftover folder could be hogging gigabytes after a Windows 11 update",
-    "link": "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/",
-    "source": "Engadget",
-    "summary": "Windows.old is likely the culprit....",
-    "keyword": "Windows",
     "audioLink": ""
   }
 ]
