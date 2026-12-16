@@ -1,5 +1,32 @@
 [
   {
+    "timestamp": "2026-12-16T15:45:00.000Z",
+    "title": "How to turn off Windows 11 Smart App Control",
+    "link": "https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/",
+    "source": "Engadget",
+    "summary": "Smart App Control on Windows 11 can block safe apps. Here are the steps to turn it off in Windows Security and when you should think twice about doing so....",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-16T15:32:41.000Z",
+    "title": "A Notorious Worm Is Back, and This Time It's Coming for Your AI Agent",
+    "link": "https://www.pcmag.com/news/a-notorious-worm-is-back-and-this-time-its-coming-for-your-ai-agent",
+    "source": "PCMag",
+    "summary": "AI-Hulud is a new variant of the Shai-Hulud malware that plants files in repositories read by Claude, Gemini, and Cursor and rapidly proliferates....",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-16T15:00:00.000Z",
+    "title": "AI Is Breaking Windows Faster Than Microsoft Can Fix It",
+    "link": "https://www.pcmag.com/news/ai-is-breaking-windows-faster-than-microsoft-can-fix-it",
+    "source": "PCMag",
+    "summary": "Microsoft just shipped its biggest Patch Tuesday ever, and AI is a big reason why. Plus: Live wallpapers and faster gaming are coming to Windows 11....",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-16T14:00:00.000Z",
     "title": "Nab Windows 11 Pro and a Full Office Suite Without Monthly Fees for $34",
     "link": "https://www.pcmag.com/deals/nab-windows-11-pro-and-a-full-office-suite-without-monthly-fees-for-34",
