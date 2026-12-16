@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-16T18:06:54.000Z",
+    "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+    "link": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+    "source": "Engadget",
+    "summary": "It will also let parents and schools use its search engine without Gemini and overviews....",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-16T16:36:00.000Z",
     "title": "States Sue to Block 'High-Risk' AI",
     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5956529186.mp3",
@@ -348,24 +357,6 @@
     "source": "Ars Technica",
     "summary": "The NemesIIS fallout is still very much in play....",
     "keyword": "Windows",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-14T18:52:47.000Z",
-    "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-    "link": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
-    "source": "Engadget",
-    "summary": "Gemini Agent is a \"personal, proactive and powerful way to get things done in one continuous conversation.\"...",
-    "keyword": "Gemini",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-14T18:13:09.000Z",
-    "title": "Google launches Gemini AI assistant to handle emails and errands - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
-    "source": "Reuters via Google",
-    "summary": "Google launches Gemini AI assistant to handle emails and errands&nbsp;&nbsp;Reuters...",
-    "keyword": "Gemini",
     "audioLink": ""
   }
 ]
