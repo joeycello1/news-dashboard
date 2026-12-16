@@ -1,5 +1,32 @@
 [
   {
+    "timestamp": "2026-12-16T23:50:12.000Z",
+    "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-4.mp3",
+    "source": "PBS Newshour",
+    "summary": "Wednesday on the News Hour, the Supreme Court will hear President Trump's appeal against an $83 million defamation judgment he owes writer E. Jean Carroll, four states are suing some of the world's biggest tech companies over what they call their 'hi...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-4.mp3"
+  },
+  {
+    "timestamp": "2026-12-16T23:45:00.000Z",
+    "title": "Trump signals openness to AI cooperation with China after dinner with Xi",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/trumpxi.mp3",
+    "source": "PBS Newshour",
+    "summary": "Following his dinner with Chinese leader Xi Jinping, President Trump said he would \"love\" to sell more relatively low-level semiconductors to China. The president's willingness to collaborate and cooperate with America's chief rival comes ahead of a...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/trumpxi.mp3"
+  },
+  {
+    "timestamp": "2026-12-16T23:40:35.000Z",
+    "title": "What's in the farm bill Congress is racing to pass before the year ends",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/farmbill.mp3",
+    "source": "PBS Newshour",
+    "summary": "Congress is racing to get a bill across the finish line that would reinforce the federal safety net for farmers, while delaying changes to the Supplemental Nutrition Assistance Program that were part of last year's Republican tax bill. It would also...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/farmbill.mp3"
+  },
+  {
     "timestamp": "2026-12-16T21:36:00.000Z",
     "title": "List of Nvidia's Investigations Keeps Growing",
     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8277177941.mp3",
@@ -313,41 +340,5 @@
     "summary": "Two aircraft collide on taxiway at New York's JFK airport, CNN reports&nbsp;&nbsp;Reuters...",
     "keyword": "CNN",
     "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-14T23:55:16.000Z",
-    "title": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/leadtapedec14.mp3",
-    "source": "PBS Newshour",
-    "summary": "President Trump welcomed world leaders to his Florida golf resort for the annual G20 summit. Trade disputes, rising energy costs and wars abroad loom over the two days of talks. Trump is also set to meet with Chinese President Xi Jinping for the four...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/leadtapedec14.mp3"
-  },
-  {
-    "timestamp": "2026-12-14T23:50:57.000Z",
-    "title": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapmonday.mp3",
-    "source": "PBS Newshour",
-    "summary": "In our news wrap Monday, the Supreme Court is allowing Texas and Louisiana to continue requiring public schools to display the Ten Commandments in classrooms, a judge ruled that the 17-year-old charged in the fatal beating of a Chinese immigrant on t...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapmonday.mp3"
-  },
-  {
-    "timestamp": "2026-12-14T23:45:28.000Z",
-    "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/powershiftinisrael.mp3",
-    "source": "PBS Newshour",
-    "summary": "The new Israeli government created a state commission of inquiry into the 2023 Oct. 7 terror attacks. It is the first step in a series of changes that Prime Minister Gadi Eisenkot and his team are promising and beginning to lay out publicly. Nick Sch...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/powershiftinisrael.mp3"
-  },
-  {
-    "timestamp": "2026-12-14T23:40:30.000Z",
-    "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/extremisminamerica.mp3",
-    "source": "PBS Newshour",
-    "summary": "The deadly shooting at the Islamic Dawah Center in Milwaukee is raising questions about the white supremacist ideology that may have motivated the gunman, the role of anti-Muslim rhetoric in fueling extremism and the growing threats facing Muslim Ame...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/extremisminamerica.mp3"
   }
 ]
