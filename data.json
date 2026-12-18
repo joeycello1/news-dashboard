@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-18T13:35:00.000Z",
+    "title": "After 30 Years and 9 Execution Dates, Richard Glossip is a Free Man",
+    "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2875687211.mp3",
+    "source": "CNN 5 Things",
+    "summary": "Congress fires back at Howard Lutnick's answers to Senate questioning on Nvidia chip exports to China. DC is suing the Trump administration to stop a New Year's Eve vote that could fast-track three of the president's controversial construction projec...",
+    "keyword": "CNN",
+    "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2875687211.mp3"
+  },
+  {
     "timestamp": "2026-12-18T11:30:06.000Z",
     "title": "We wanted a luxe retro look': transforming an apartment in a Victorian workhouse into a party pad",
     "link": "https://www.theguardian.com/lifeandstyle/2026/dec/18/apartment-victorian-workhouse-party-pad",
@@ -241,59 +250,5 @@
     "summary": "A major legal showdown over artificial intelligence is heating up. A bill to release more Jeffrey Epstein files could automatically become law today. A massive defense policy bill goes down in flames, putting a 65-year congressional streak at risk. T...",
     "keyword": "podcastchoices.com",
     "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5956529186.mp3"
-  },
-  {
-    "timestamp": "2026-12-16T15:45:00.000Z",
-    "title": "How to turn off Windows 11 Smart App Control",
-    "link": "https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/",
-    "source": "Engadget",
-    "summary": "Smart App Control on Windows 11 can block safe apps. Here are the steps to turn it off in Windows Security and when you should think twice about doing so....",
-    "keyword": "Windows",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-16T15:32:41.000Z",
-    "title": "A Notorious Worm Is Back, and This Time It's Coming for Your AI Agent",
-    "link": "https://www.pcmag.com/news/a-notorious-worm-is-back-and-this-time-its-coming-for-your-ai-agent",
-    "source": "PCMag",
-    "summary": "AI-Hulud is a new variant of the Shai-Hulud malware that plants files in repositories read by Claude, Gemini, and Cursor and rapidly proliferates....",
-    "keyword": "Gemini",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-16T15:00:00.000Z",
-    "title": "AI Is Breaking Windows Faster Than Microsoft Can Fix It",
-    "link": "https://www.pcmag.com/news/ai-is-breaking-windows-faster-than-microsoft-can-fix-it",
-    "source": "PCMag",
-    "summary": "Microsoft just shipped its biggest Patch Tuesday ever, and AI is a big reason why. Plus: Live wallpapers and faster gaming are coming to Windows 11....",
-    "keyword": "Windows",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-16T14:00:00.000Z",
-    "title": "Nab Windows 11 Pro and a Full Office Suite Without Monthly Fees for $34",
-    "link": "https://www.pcmag.com/deals/nab-windows-11-pro-and-a-full-office-suite-without-monthly-fees-for-34",
-    "source": "PCMag",
-    "summary": "This software bundle combines Windows 11 Pro with Microsoft Office Pro 2021, giving you an operating system upgrade and a full desktop productivity suite for a single payment at 92% off....",
-    "keyword": "Windows",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-16T12:40:00.000Z",
-    "title": "NYT Report Claims the Nvidia CEO Admitted to More Affairs",
-    "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8685850382.mp3",
-    "source": "CNN 5 Things",
-    "summary": "A new report claims Nvidia's Jensen Huang admitted to more affairs with foreign women than he'd previously disclosed. New York's governor announced new funding to boost subway safety amid growing concerns. A special forces soldier who won a bet on th...",
-    "keyword": "podcastchoices.com",
-    "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8685850382.mp3"
-  },
-  {
-    "timestamp": "2026-12-16T12:32:36.000Z",
-    "title": "Meta's Muse AI Agent Finally Gets Its Own Windows App",
-    "link": "https://www.pcmag.com/news/metas-muse-ai-agent-finally-gets-its-own-windows-app",
-    "source": "PCMag",
-    "summary": "Two months after first teasing a Windows version, Meta has introduced its popular agent to a whole new platform....",
-    "keyword": "Windows",
-    "audioLink": ""
   }
 ]
