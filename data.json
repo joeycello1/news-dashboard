@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-18T18:50:29.000Z",
+    "title": "Fixing This Windows 11 Bug Can Require a Recovery Reinstall, Microsoft Says",
+    "link": "https://www.pcmag.com/news/fixing-this-windows-11-bug-can-require-a-recovery-reinstall-microsoft-says",
+    "source": "PCMag",
+    "summary": "A software bug can prevent certain Windows 11 PCs from updating to the December security patch. Microsoft's fix can involve a reinstall through the recovery settings....",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-18T18:09:16.000Z",
     "title": "The Guardian view on the Epstein files: a defeat for Trump - but more importantly, a victory for survivors | Editorial",
     "link": "https://www.theguardian.com/commentisfree/2026/dec/18/the-guardian-view-on-the-epstein-files-a-defeat-for-trump-but-more-importantly-a-victory-for-survivors",
@@ -250,14 +259,5 @@
     "summary": "New York's Attorney General Letitia James has opened a probe into Nvidia ahead of Commerce Secretary Howard Lutnick's congressional testimony on Thursday.&nbsp;The Supreme Court agrees to hear President Donald Trump's appeal in E. Jean Carroll's case...",
     "keyword": "podcastchoices.com",
     "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8277177941.mp3"
-  },
-  {
-    "timestamp": "2026-12-16T19:09:31.000Z",
-    "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-    "link": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-    "source": "The Guardian",
-    "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on studentsGoogle has agreed to pay $1bn to settle claims brought by the US's main trade regulator, which accused the company of violating laws p...",
-    "keyword": "Gemini",
-    "audioLink": ""
   }
 ]
