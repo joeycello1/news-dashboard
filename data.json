@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-18T16:33:45.000Z",
+    "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+    "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+    "source": "Ars Technica",
+    "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens....",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-18T16:18:00.000Z",
+    "title": "Elizabeth Holmes Makes Hail Mary Attempt for Freedom",
+    "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8497199551.mp3",
+    "source": "CNN 5 Things",
+    "summary": "Luigi Mangione faces sentencing in New York federal court for the 2024 killing of UnitedHealthcare's CEO. Jacky Liang is being laid to rest today after a brutal New York subway attack. President Trump seems to be throwing political caution and public...",
+    "keyword": "podcastchoices.com",
+    "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY8497199551.mp3"
+  },
+  {
     "timestamp": "2026-12-18T13:35:00.000Z",
     "title": "After 30 Years and 9 Execution Dates, Richard Glossip is a Free Man",
     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY2875687211.mp3",
@@ -241,14 +259,5 @@
     "summary": "It will also let parents and schools use its search engine without Gemini and overviews....",
     "keyword": "Gemini",
     "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-16T16:36:00.000Z",
-    "title": "States Sue to Block 'High-Risk' AI",
-    "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5956529186.mp3",
-    "source": "CNN 5 Things",
-    "summary": "A major legal showdown over artificial intelligence is heating up. A bill to release more Jeffrey Epstein files could automatically become law today. A massive defense policy bill goes down in flames, putting a 65-year congressional streak at risk. T...",
-    "keyword": "podcastchoices.com",
-    "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY5956529186.mp3"
   }
 ]
