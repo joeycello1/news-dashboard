@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-18T00:09:49.000Z",
+    "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+    "link": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+    "source": "Engadget",
+    "summary": "Parents told the company in 2023 they were worried about the effect AI could have on their kids....",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-17T23:55:41.000Z",
+    "title": "Congress pushes back against Trump, overriding his Epstein files veto",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/epstein1.mp3",
+    "source": "PBS Newshour",
+    "summary": "A bill that aims to force the release of more Epstein files has now become law. In a rare act of defiance, Congress voted swiftly and overwhelmingly to override President Trump's veto for the first time since he returned to the White House. The Senat...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/epstein1.mp3"
+  },
+  {
     "timestamp": "2026-12-17T23:50:38.000Z",
     "title": "Epstein survivor on Trump's veto and the fight to make files public",
     "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/epstein2.mp3",
@@ -286,14 +304,5 @@
     "summary": "Google Gemini&#39;s &#39;Computer Use&#39; feature on Mac doesn&#39;t require a paid subscription anymore....",
     "keyword": "Gemini",
     "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-15T23:55:24.000Z",
-    "title": "G20 ends with divisions over Russia and Ukraine war on full display",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/lizdebrief.mp3",
-    "source": "PBS Newshour",
-    "summary": "G20 world leaders wrapped up their final day in Florida, releasing a joint declaration on areas of agreement, but no mention of serious issues, like AI regulation or Russia's war in Ukraine, which loomed large once again. Though the summit has ended,...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/lizdebrief.mp3"
   }
 ]
