@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-18T23:55:20.000Z",
+    "title": "News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_01_news-wrap-1.mp3",
+    "source": "PBS Newshour",
+    "summary": "In our news wrap Friday, a federal judge in New York sentenced Luigi Mangione to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson, Elizabeth Holmes is seeking to have her fraud conviction vacated in a bid to secure...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_01_news-wrap-1.mp3"
+  },
+  {
+    "timestamp": "2026-12-18T23:50:58.000Z",
+    "title": "Congo races to contain Ebola as outbreak nears city of 17 million",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_02_ebola-surge-in-drc.mp3",
+    "source": "PBS Newshour",
+    "summary": "The Democratic Republic of the Congo is in the grip of the second-largest Ebola outbreak on record, with more than 13,000 confirmed cases, over 6,500 deaths and no approved vaccine for the rare strain driving it. Geoff Bennett discussed the growing c...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_02_ebola-surge-in-drc.mp3"
+  },
+  {
     "timestamp": "2026-12-18T23:45:57.000Z",
     "title": "What's in the Protect College Sports Act and how it could transform the NCAA",
     "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_03_game-changer-college-sports-legislation.mp3",
@@ -286,14 +304,5 @@
     "summary": "Bold brushstroke fonts and hyperreal images of burgers - an AI aesthetic promising the impossible has taken over the high street. How did we get here?Somehow, suddenly, everything started looking the same. At some point in the past six months, every...",
     "keyword": "uncanny valley",
     "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-16T23:55:52.000Z",
-    "title": "Minnesota charges against agent in Pretti killing set up state-federal legal battle",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/alexpretti.mp3",
-    "source": "PBS Newshour",
-    "summary": "Minnesota prosecutors are seeking the arrest of a Border Patrol agent who shot and killed Alex Pretti last winter. The agent, Jesus Ochoa, is charged with second-degree murder. He is not in custody and is believed to be in Texas. The Justice Departme...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/alexpretti.mp3"
   }
 ]
