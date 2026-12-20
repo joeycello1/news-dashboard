@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-20T23:00:00.000Z",
+    "title": "Why Windows updates take so long (and how to make the next one faster)",
+    "link": "https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/",
+    "source": "Engadget",
+    "summary": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times....",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-20T19:52:11.000Z",
     "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
     "link": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
@@ -133,59 +142,5 @@
     "summary": "America's newest UNESCO World Heritage Site is home to a powerful natural defense against climate change. A nonprofit in Bangladesh is using skateboarding to help at-risk youth build confidence and stability. An Amazon delivery driver spread a little...",
     "keyword": "podcastchoices.com",
     "audioLink": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9069893588.mp3"
-  },
-  {
-    "timestamp": "2026-12-18T23:55:20.000Z",
-    "title": "News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_01_news-wrap-1.mp3",
-    "source": "PBS Newshour",
-    "summary": "In our news wrap Friday, a federal judge in New York sentenced Luigi Mangione to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson, Elizabeth Holmes is seeking to have her fraud conviction vacated in a bid to secure...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_01_news-wrap-1.mp3"
-  },
-  {
-    "timestamp": "2026-12-18T23:50:58.000Z",
-    "title": "Congo races to contain Ebola as outbreak nears city of 17 million",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_02_ebola-surge-in-drc.mp3",
-    "source": "PBS Newshour",
-    "summary": "The Democratic Republic of the Congo is in the grip of the second-largest Ebola outbreak on record, with more than 13,000 confirmed cases, over 6,500 deaths and no approved vaccine for the rare strain driving it. Geoff Bennett discussed the growing c...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_02_ebola-surge-in-drc.mp3"
-  },
-  {
-    "timestamp": "2026-12-18T23:45:57.000Z",
-    "title": "What's in the Protect College Sports Act and how it could transform the NCAA",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_03_game-changer-college-sports-legislation.mp3",
-    "source": "PBS Newshour",
-    "summary": "College football's playoffs are underway, but another battle is brewing off the field. As soon as this weekend, the Senate could vote on the Protect College Sports Act. This sweeping bill would give the NCAA greater power over the system and fundamen...",
-    "keyword": "NPR",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_03_game-changer-college-sports-legislation.mp3"
-  },
-  {
-    "timestamp": "2026-12-18T23:40:00.000Z",
-    "title": "Poland prepares for possible battle with Russia on NATO's eastern flank",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_04_the-russia-threat-poland-on-nato-s-easte.mp3",
-    "source": "PBS Newshour",
-    "summary": "Last month, three Russian cruise missiles crashed inside Poland, putting Polish forces on heightened alert. Warsaw is now pressing Washington for a permanent U.S. military base as Russia continues its campaign of aggression against a key NATO ally. S...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_04_the-russia-threat-poland-on-nato-s-easte.mp3"
-  },
-  {
-    "timestamp": "2026-12-18T23:00:00.000Z",
-    "title": "AcePDF's Lifetime Editor for Windows and Mac Is Only $21 Right Now",
-    "link": "https://www.pcmag.com/deals/acepdfs-lifetime-editor-for-windows-and-mac-is-only-21-right-now",
-    "source": "PCMag",
-    "summary": "Convert PDFs, extract editable text from scans, and merge or split pages with this lifetime editor. One license works on two devices, and it's on sale for 79% off....",
-    "keyword": "Windows",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-18T22:55:08.000Z",
-    "title": "PBS station learned \"important lessons\" after losing access to 50TB of data",
-    "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-    "source": "Ars Technica",
-    "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it....",
-    "keyword": "PBS",
-    "audioLink": ""
   }
 ]
