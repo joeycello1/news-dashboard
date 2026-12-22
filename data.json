@@ -1,5 +1,32 @@
 [
   {
+    "timestamp": "2026-12-22T23:50:16.000Z",
+    "title": "News Wrap: Winter weather and storms make travel treacherous",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_02_news-wrap.mp3",
+    "source": "PBS Newshour",
+    "summary": "In our news wrap Tuesday, a massive winter storm stretching from Arizona to the upper Midwest is pushing east and threatening holiday travel plans for millions, a federal judge has ordered the release of a woman arrested by ICE at Seattle-Tacoma Airp...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_02_news-wrap.mp3"
+  },
+  {
+    "timestamp": "2026-12-22T23:45:05.000Z",
+    "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_03_congress-restricts-ai-chip-exports-to-ch.mp3",
+    "source": "PBS Newshour",
+    "summary": "Congress passed sweeping new legislation tightening restrictions on advanced AI chips and the equipment used to make them. The new bill aims to block China's access to crucial hardware and crack down on the kind of smuggling that has engulfed U.S. ch...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_03_congress-restricts-ai-chip-exports-to-ch.mp3"
+  },
+  {
+    "timestamp": "2026-12-22T23:40:44.000Z",
+    "title": "Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_04_red-cross-headquarters-sale-to-trump-lib-1.mp3",
+    "source": "PBS Newshour",
+    "summary": "The Trump administration is looking to expand the White House grounds through the controversial sale of the historic American Red Cross headquarters. The building is being sold to the president's library foundation for just $25 million, a fraction of...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_04_red-cross-headquarters-sale-to-trump-lib-1.mp3"
+  },
+  {
     "timestamp": "2026-12-22T21:22:00.000Z",
     "title": "How Long Will It Take to Re-Eliminate Measles?",
     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/2nzGkisFXQswLYT5s325/traffic.megaphone.fm/WMHY9006290427.mp3",
@@ -240,15 +267,6 @@
     "source": "The Guardian",
     "summary": "The prolific actor had more than 250 roles across sci-fi, horror and drama films and TV, including Steven Spielberg's Close Encounters of the Third KindLance Henriksen, who played Bishop in the Alien film franchise and Frank Black in the TV series Mi...",
     "keyword": "aliens",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-20T23:00:00.000Z",
-    "title": "Why Windows updates take so long (and how to make the next one faster)",
-    "link": "https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/",
-    "source": "Engadget",
-    "summary": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times....",
-    "keyword": "Windows",
     "audioLink": ""
   }
 ]
