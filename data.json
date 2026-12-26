@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-26T18:00:00.000Z",
+    "title": "This $199 Windows 11 Pro License Is Under $10",
+    "link": "https://www.pcmag.com/deals/this-199-windows-11-pro-license-is-under-10",
+    "source": "PCMag",
+    "summary": "Save 94% on the full Pro version, including Copilot, Windows Sandbox, and hardware-backed TPM 2.0 security. It's only $10 instead of $199 right now!...",
+    "keyword": "Windows",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-26T15:15:00.000Z",
     "title": "The most helpful updates in Windows 11's December patch",
     "link": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/",
@@ -150,15 +159,6 @@
     "source": "Al Jazeera",
     "summary": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings....",
     "keyword": "ufo",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-24T18:00:00.000Z",
-    "title": "A Full Year of Autodesk AutoCAD LT Is on Sale for 73% Off Right Now",
-    "link": "https://www.pcmag.com/deals/a-full-year-of-autodesk-autocad-lt-is-on-sale-for-73-off-right-now",
-    "source": "PCMag",
-    "summary": "Enjoy professional 2D drafting, DWG Compare, and AutoLISP automation on Windows or Mac. The New Year price ends Jan. 3, so grab it while you can!...",
-    "keyword": "Windows",
     "audioLink": ""
   }
 ]
