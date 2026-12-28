@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-28T14:23:48.000Z",
+    "title": "Google Adds Safeguards to Stop Gemini Models From Breaking Cryptography",
+    "link": "https://www.pcmag.com/news/google-adds-safeguards-to-stop-gemini-models-from-breaking-cryptography",
+    "source": "PCMag",
+    "summary": "Google will prohibit the use of Gemini models to weaken cryptography and add new safeguards that prevent its Carbon and Neon models from accepting requests to do so....",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-28T14:00:23.000Z",
+    "title": "Black Box: The Chatbots | Spirals | Episode 1",
+    "link": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
+    "source": "The Guardian",
+    "summary": "Across the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has 'awakened', or is leading them to a higher spiritual realm. The...",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-28T13:36:05.000Z",
     "title": "Windows 11 Pro Is Under $10 for a Limited Time",
     "link": "https://www.pcmag.com/deals/windows-11-pro-is-under-10-for-a-limited-time",
@@ -168,24 +186,6 @@
     "source": "PCMag",
     "summary": "1min.AI puts models from OpenAI, Anthropic, Google, Meta, Mistral, and Cohere behind one login. This 87% off deal is back through Jan. 3 and cuts the Advanced Business Plan from $619 to $65!...",
     "keyword": "Gemini",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-26T14:30:15.000Z",
-    "title": "Congress Wraps Up, Education Department Future, Presidential Primaries Lookahead",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6091303/congress-wraps-up-education-department-future-presidential-primaries-lookahead",
-    "source": "NPR's Up First",
-    "summary": "The 119th Congress went out with a bang, unanimously passing the Export Controls Modernization Act, while the next Congress looks to re-build the U.S. Department of Education in the new year. See pcm.adswizz.com for information about our collection...",
-    "keyword": "NPR",
-    "audioLink": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/a55d1d06-79f2-42aa-ac6c-61696abac2c2/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=a55d1d06-79f2-42aa-ac6c-61696abac2c2&feed=HMwRVgVt&t=podcast&e=nx-s1-6091303&p=510318&d=1020&size=16320932"
-  },
-  {
-    "timestamp": "2026-12-26T14:01:29.000Z",
-    "title": "Unwrapped a New PC? Do These 11 Things on Day One",
-    "link": "https://www.pcmag.com/how-to/unwrapped-a-new-pc-do-these-11-things-on-day-one",
-    "source": "PCMag",
-    "summary": "Out of the box' doesn't mean 'out of the woods.' These essential first steps will tidy up Windows, lock it down, and get your new PC ready for real work and play....",
-    "keyword": "Windows",
     "audioLink": ""
   }
 ]
