@@ -1,5 +1,41 @@
 [
   {
+    "timestamp": "2026-12-29T16:51:09.000Z",
+    "title": "The power of making peace with your parents",
+    "link": "https://flex2.acast.com/s/settle-in-with-pbs-news/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/tony_full_edit_final2.mp3",
+    "source": "PBS Newshour",
+    "summary": "Is it possible to make peace with your father after years of estrangement? In the latest episode of Settle In, award-winning investigative journalist Tony Plohetski tells Geoff Bennett about interviewing his father on his death bed and how the proces...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/settle-in-with-pbs-news/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/tony_full_edit_final2.mp3"
+  },
+  {
+    "timestamp": "2026-12-29T16:12:23.000Z",
+    "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+    "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "source": "The Guardian",
+    "summary": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving 'employee credential', Alphabet-owned company saysGoogle has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack.The tech company said...",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-29T16:10:24.000Z",
+    "title": "Google says a hacker stole code from two of its Gemini AI models",
+    "link": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+    "source": "Engadget",
+    "summary": "It's unclear exactly what the attacker obtained....",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
+    "timestamp": "2026-12-29T15:58:19.000Z",
+    "title": "Google says attacker stole code of two Gemini AI models in data breach - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+    "source": "Reuters via Google",
+    "summary": "Google says attacker stole code of two Gemini AI models in data breach&nbsp;&nbsp;Reuters...",
+    "keyword": "Gemini",
+    "audioLink": ""
+  },
+  {
     "timestamp": "2026-12-29T14:00:53.000Z",
     "title": "Black Box: The Chatbots | 14 Days | Episode 2",
     "link": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
@@ -258,15 +294,6 @@
     "source": "The Guardian",
     "summary": "Character actor who was a familiar face and unnerving presence in dozens of films including Aliens and The TerminatorModern cinema might have looked very different had the film-maker James Cameron stuck to his guns and cast an unknown actor as the re...",
     "keyword": "aliens",
-    "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-27T16:02:01.000Z",
-    "title": "AI-generated words and images require human oversight | Letters",
-    "link": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
-    "source": "The Guardian",
-    "summary": "Don't be fooled by posters that favour slick style over meaningful substance, warns Rebecca RothwellLinguists and editors will recognise&nbsp;a parallel between AI-generated takeaway posters (Signs of the times: how AI tools are taking takeaway poste...",
-    "keyword": "uncanny valley",
     "audioLink": ""
   }
 ]
