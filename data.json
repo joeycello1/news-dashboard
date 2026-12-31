@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-30T23:55:54.000Z",
+    "title": "What makes this week's storms in California so powerful and dangerous",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_01_california-storms.mp3",
+    "source": "PBS Newshour",
+    "summary": "A massive series of storms is starting to pummel California, bringing heavy rain, snow and widespread flooding. The powerful atmospheric river snapped trees and swamped cities north of San Francisco. In Southern California, some communities could see...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_01_california-storms.mp3"
+  },
+  {
+    "timestamp": "2026-12-30T23:50:45.000Z",
+    "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_02_u-s-strike-on-cuba.mp3",
+    "source": "PBS Newshour",
+    "summary": "A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American airstrikes on Monday. Global criticism continued, most notably from Pope Leo, but President Trump further defended his decision to attack militar...",
+    "keyword": "PBS",
+    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_02_u-s-strike-on-cuba.mp3"
+  },
+  {
     "timestamp": "2026-12-30T23:45:54.000Z",
     "title": "Inside Cuba, reporter describes reaction to U.S. strikes",
     "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_03_cuba-strike-discussion.mp3",
@@ -295,14 +313,5 @@
     "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows....",
     "keyword": "Windows",
     "audioLink": ""
-  },
-  {
-    "timestamp": "2026-12-28T23:55:12.000Z",
-    "title": "Trump defends Cuba strikes, but critics question evidence of weapons threat",
-    "link": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_01_u-s-strike-on-cuba.mp3",
-    "source": "PBS Newshour",
-    "summary": "President Trump ordered airstrikes on military facilities in Cuba to destroy what he called a \"direct threat\" to U.S. national security. The president said the Cuban government was stockpiling offensive drones and torpedoes, but offered little eviden...",
-    "keyword": "PBS",
-    "audioLink": "https://flex2.acast.com/s/pbs-newshour-segments/u/d3i6fh83elv35t.cloudfront.net/static/2026/12/seg_01_u-s-strike-on-cuba.mp3"
   }
 ]
